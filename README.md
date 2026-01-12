@@ -1,3 +1,4 @@
+![logo](https://github.com/Suman-Mondal007/Suman-Mondal007/blob/Suman-code/suman.png)
 <h1 align="center">Hi 👋, I'm Suman Mondal</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
@@ -21,6 +22,8 @@
 <a href="https://fb.com/suman.mondal.52" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="suman mondal" height="30" width="40" /></a>
 <a href="https://instagram.com/imsumanmondal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="imsumanmondal" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/sumanmondal_007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sumanmondal_007" height="30" width="40" /></a>
+  <a href="https://www.hackerearth.com/suman_mondal2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="suman_mondal2" height="30" width="40" /></a>
+
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -49,5 +52,4 @@
 
 ### 📊 My GitHub Stats
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=suman-mondal007&show_icons=true&locale=en" alt="suman-mondal007" /></p>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=suman-mondal007&" alt="suman-mondal007" /></p>
